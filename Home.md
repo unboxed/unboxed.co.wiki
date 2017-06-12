@@ -2,4 +2,4 @@
 
 content
 
-[link](http://google.com)
+[Other Page](other_page)
